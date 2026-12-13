@@ -40,12 +40,14 @@ brew "uv"                      # Extremely fast Python package installer/resolve
 brew "pipx"                    # Installs and runs Python CLI apps in isolated envs
 brew "micro"                   # Terminal text editor with intuitive, GUI-like keybinds
 brew "pup"                     # Command-line tool for parsing HTML
-brew "cloudflare-wrangler"     # CLI for building and deploying Cloudflare Workers
+brew "wrangler"                # CLI for building and deploying Cloudflare Workers
+brew "wget"                    # HTTP/HTTPS file downloader
 cask "orbstack"                # Lightning-fast, lightweight Docker Desktop alternative
 cask "nova"                    # Panic's beautifully designed native macOS code editor
 cask "github"                  # GitHub Desktop GUI
 brew "mas"                     # Mac App Store CLI installer for a fully complete Brewfile
 cask "claude-code"             # Claude Code CLI
+cask "codex"                   # OpenAI's coding agent that runs in your terminal
 brew "cmake"                   # Cross-platform build system
 brew "ninja"                   # Small, fast build system
 brew "python@3.12"             # Python 3.12
@@ -85,6 +87,7 @@ brew "fzf"                     # Command-line fuzzy finder
 brew "fclones"                 # Efficient duplicate file finder
 brew "navi"                    # Interactive cheatsheet tool for the command line
 brew "mackup"                  # Backs up application settings to iCloud/Drive
+brew "rclone"                  # Sync files to cloud object storage and Cloudflare R2
 cask "a-better-finder-rename"  # Advanced bulk file renaming utility
 cask "appcleaner"              # Thoroughly uninstalls Mac apps and their hidden files
 cask "daisydisk"               # Visualizes disk usage to help clear space
