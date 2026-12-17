@@ -78,3 +78,7 @@ esac
     [[ -r "${HOMEBREW_PREFIX:-/opt/homebrew}/share/$f" ]] && source "${HOMEBREW_PREFIX:-/opt/homebrew}/share/$f"
   done
 }
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/corbet/.local/bin:$PATH"
