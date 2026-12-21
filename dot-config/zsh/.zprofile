@@ -16,3 +16,7 @@ path=("$HOME/.local/bin" "$BUN_INSTALL/bin" $path "$HOME/.lmstudio/bin")
 
 # OrbStack adds this line itself when it is missing.
 source ~/.orbstack/shell/init.zsh 2>/dev/null || :
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/corbet/.local/bin:$PATH"
