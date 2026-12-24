@@ -8,6 +8,7 @@
 tap "maxghenis/tap", trusted: true # Third-party formula tap (auto-trusted on install)
 tap "vukkt/tap"                # iglass terminal themes
 tap "youssofal/mtplx"          # MTPLX speculative decoding for MLX
+tap "tsonglew/tap"             # dutis, declarative default-app manager
 
 # ==============================================================================
 # SHELL, TERMINAL & PROMPT
@@ -101,6 +102,11 @@ brew "mactop"                  # Apple silicon top
 brew "tag"                     # Read and write Finder tags from the command line
 cask "transnomino"             # Batch file renamer
 cask "xattred"                 # Extended attribute editor
+brew "tsonglew/tap/dutis"      # Default apps for file types and URL schemes, with plan/diff and a read-only MCP server
+brew "utiluti"                 # Read and set default apps by UTI and URL scheme
+brew "f3d"                     # Headless 3D viewer: renders STL, STEP and 3MF to PNG
+cask "qlmarkdown"              # Quick Look for Markdown, plus qlmarkdown_cli (Markdown to HTML)
+cask "syntax-highlight"        # Quick Look for source code, plus syntax_highlight_cli
 
 # ==============================================================================
 # SECURITY & PRIVACY
