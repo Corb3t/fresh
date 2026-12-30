@@ -9,6 +9,7 @@ tap "maxghenis/tap", trusted: true # Third-party formula tap (auto-trusted on in
 tap "vukkt/tap"                # iglass terminal themes
 tap "youssofal/mtplx"          # MTPLX speculative decoding for MLX
 tap "tsonglew/tap"             # dutis, declarative default-app manager
+tap "getsentry/xcodebuildmcp"  # mobilebuildmcp, Xcode builds and tests from the CLI
 
 # ==============================================================================
 # SHELL, TERMINAL & PROMPT
@@ -167,6 +168,17 @@ brew "imagemagick"             # Convert and resize images (WebP, AVIF)
 brew "yt-dlp"                  # Download video and audio from the web
 brew "tesseract"               # OCR engine
 brew "httrack"                 # Mirror a website for offline reading
+
+# ==============================================================================
+# IOS & SWIFT
+# ==============================================================================
+cask "tuist"                   # Generates Xcode projects from Project.swift
+brew "getsentry/xcodebuildmcp/mobilebuildmcp", trusted: true # Headless Simulator builds, tests and UI snapshots
+brew "xcbeautify"              # Compact xcodebuild output
+brew "swiftlint"               # Swift linter
+brew "asc"                     # App Store Connect CLI. TestFlight build numbers and processing status
+brew "xcodes"                  # Installs and switches Xcode releases and Simulator runtimes
+brew "aria2"                   # Parallel downloader. xcodes uses it when present
 
 # ==============================================================================
 # ANDROID & HARDWARE
